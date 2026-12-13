@@ -7272,7 +7272,12 @@
   <!-- EMBEDDED portrait -->
   <style>
     :root {
-      --dp: url("docs/biodata/pas-foto.jpg?v=2")
+      --dp: url("docs/biodata/pas-foto.jpg?v=3");
+      --dp: image-set(
+        url("docs/biodata/pas-foto.avif?v=3") type("image/avif"),
+        url("docs/biodata/pas-foto.webp?v=3") type("image/webp"),
+        url("docs/biodata/pas-foto.jpg?v=3") type("image/jpeg")
+      );
     }
   </style>
 </body>
