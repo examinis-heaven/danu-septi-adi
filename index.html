@@ -50,7 +50,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 
 <body>
@@ -1218,12 +1218,132 @@
         <div class="work-head">
           <div class="sec-head">
             <span class="eyebrow" data-reveal>04 — Selected work</span>
-            <h2 class="h2" data-split>Systems I've engineered</h2>
-            <p class="lead" data-reveal>Delivered across 3 organizations (PT Val The Consultan, PT Vpoint Mediasolusindo,
-              and ITATS Surabaya) using <strong>Agile</strong> workflows — production web platforms, multi-brand
-              automation pipelines, security microservices, and academic systems built for measurable results. Click any
-              project for details.</p>
+            <h2 class="h2" data-split>Live Projects &amp; <span class="grad">Open-Source Showcase</span></h2>
+            <p class="lead" data-reveal>Real production websites, Pure-Rust infrastructure tools, and Android/Desktop apps — complete with live animated desktop, mobile &amp; emulator previews. Internal/NDA enterprise systems are listed below.</p>
           </div>
+        </div>
+
+        <!-- FLAGSHIP LIVE SHOWCASE: RUST CPANEL (DESKTOP + MOBILE GIF) -->
+        <article class="live-flagship" data-reveal>
+          <div>
+            <span class="kicker">Flagship Live · 100% Pure Rust</span>
+            <h3 style="margin:8px 0 10px;font-size:24px">Rust cPanel — Web Hosting Control Panel</h3>
+            <p class="desc" style="margin:0 0 14px;color:#cbd5e1">Ultra-lightweight hosting control panel built in 100% Pure Rust (Axum, Tokio, SQLite, Native PTY, Built-in FTP) with Thin Glassmorphism UI, Standalone File Manager, All-in-One Cloudflare Control Center (1 API Token), Multi-Runtime PHP/Node/Rust, and 0 CVE.</p>
+            <ul class="tags" style="margin-bottom:16px">
+              <li>Rust / Axum</li>
+              <li>Brotli 13.9 KB</li>
+              <li>Cloudflare API</li>
+              <li>Built-in FTP</li>
+              <li>2FA TOTP</li>
+            </ul>
+            <div class="live-links">
+              <a class="btn btn-primary" href="https://panel.danuseptiadi.my.id" target="_blank" rel="noopener">Open Live Panel <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              <a class="btn btn-ghost" href="https://github.com/examinis-heaven/rust-cpanel" target="_blank" rel="noopener"><svg class="si"><use href="#si-github" /></svg>Source Code</a>
+            </div>
+          </div>
+          <div class="dual-device">
+            <img class="desk-shot" src="/assets/previews/rust-cpanel-desktop.gif" alt="Rust cPanel Desktop Thin Glassmorphism Preview" loading="lazy" />
+            <img class="mob-shot" src="/assets/previews/rust-cpanel-mobile.gif" alt="Rust cPanel Mobile Responsive Preview" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- LIVE & OPEN-SOURCE PROJECTS GRID (WITH ANIMATED GIF SNAPSHOTS) -->
+        <div class="live-grid">
+          <article class="live-card" data-reveal>
+            <div class="live-media">
+              <span class="live-pill">● LIVE PRODUCTION</span>
+              <img src="/assets/previews/valivingbali.gif" alt="Valiving Bali Live Website Preview" loading="lazy" />
+            </div>
+            <div class="live-body">
+              <h3>Valiving Bali</h3>
+              <p>Lifestyle, hospitality &amp; villa workforce management platform in Bali (VTC Group) with modern responsive UI, technical SEO, and real-time lead intake.</p>
+              <ul class="tags"><li>Fullstack Web</li><li>VTC Group</li><li>SEO</li></ul>
+              <div class="live-links">
+                <a class="link-go" href="https://valivingbali.com/" target="_blank" rel="noopener">Visit Live Site <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="live-card" data-reveal>
+            <div class="live-media">
+              <span class="live-pill">● LIVE PRODUCTION</span>
+              <img src="/assets/previews/vtcgroup.gif" alt="VTC Group Live Corporate Website Preview" loading="lazy" />
+            </div>
+            <div class="live-body">
+              <h3>Val The Consultant Group (VTC)</h3>
+              <p>Multi-brand corporate web ecosystem connecting 8 business units under PT Val The Consultan with centralized CMS and automated webhook pipelines.</p>
+              <ul class="tags"><li>Corporate Hub</li><li>Multi-Brand</li><li>Automation</li></ul>
+              <div class="live-links">
+                <a class="link-go" href="https://vtcgroup.id/" target="_blank" rel="noopener">Visit Live Site <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="live-card" data-reveal>
+            <div class="live-media">
+              <span class="live-pill">● LIVE WEB APP</span>
+              <img src="/assets/previews/2fa-live-code.gif" alt="2FA Live Code TOTP Authenticator Preview" loading="lazy" />
+            </div>
+            <div class="live-body">
+              <h3>2FA Live Code</h3>
+              <p>Ultra-lightweight, zero-tracking, 100% client-side Liquid Glass 2FA TOTP authenticator with bulk token mode and offline QR code export.</p>
+              <ul class="tags"><li>Security</li><li>TOTP</li><li>Zero-Tracking</li></ul>
+              <div class="live-links">
+                <a class="link-go" href="https://examinis-heaven.github.io/2fa-live-code/" target="_blank" rel="noopener">Launch App <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+                <a class="link-go" href="https://github.com/examinis-heaven/2fa-live-code" target="_blank" rel="noopener">GitHub <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="live-card" data-reveal>
+            <div class="live-media">
+              <span class="live-pill oss">📱 ANDROID EMULATOR CAPTURE</span>
+              <img src="/assets/previews/classic-portal-android.gif" alt="Classic Portal Android Retro Emulator Preview" loading="lazy" />
+            </div>
+            <div class="live-body">
+              <h3>Classic Portal (Android)</h3>
+              <p>Lightweight Cosmic Glassmorphism multi-console retro emulator for Android with public APK release &amp; in-app update channel.</p>
+              <ul class="tags"><li>Android</li><li>Emulator</li><li>Glassmorphism</li></ul>
+              <div class="live-links">
+                <a class="link-go" href="https://github.com/examinis-heaven/Classic-Portal-Releases" target="_blank" rel="noopener">Download APK Releases <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="live-card" data-reveal>
+            <div class="live-body">
+              <span class="kicker">Open Source · Pure Rust Desktop</span>
+              <h3>Classic Portal Desktop</h3>
+              <p>Pure-Rust PS5-style multi-console emulation hub for Windows x64 supporting classic systems from NES to PS4 with controller-first UI.</p>
+              <ul class="tags"><li>Rust</li><li>Windows x64</li><li>Desktop App</li></ul>
+              <div class="live-links">
+                <a class="link-go" href="https://github.com/examinis-heaven/Classic-Portal-Desktop-Releases" target="_blank" rel="noopener">Windows Releases <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="live-card" data-reveal>
+            <div class="live-body">
+              <span class="kicker">Open Source · Systems &amp; CLI</span>
+              <h3>Rust-SSH &amp; PixPress</h3>
+              <p>Portable OpenSSH-compatible SSH &amp; SFTP server in Rust (12 targets: Windows, Linux, Android/TV, macOS, FreeBSD) plus high-speed Go image optimizer CLI.</p>
+              <ul class="tags"><li>Rust SSH/SFTP</li><li>12 Targets</li><li>Go CLI</li></ul>
+              <div class="live-links">
+                <a class="link-go" href="https://github.com/examinis-heaven/rust-ssh" target="_blank" rel="noopener">Rust-SSH <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+                <a class="link-go" href="https://github.com/examinis-heaven/pixpress" target="_blank" rel="noopener">PixPress <svg class="i up"><use href="#i-arrow-up-right" /></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- NON-PUBLIC / INTERNAL / NDA PROJECTS (MOVED TO LOWER SECTION) -->
+        <div class="nda-divider" id="internal-work" data-reveal>
+          <span class="eyebrow">Internal &amp; Enterprise Track Record (Non-Public / NDA)</span>
+          <h3>Private Enterprise &amp; Academic Systems</h3>
+          <p>Production platforms, internal microservices, and academic systems delivered for PT Val The Consultan, PT Vpoint Mediasolusindo, and ITATS Surabaya that are private/NDA. Click any project for architecture details.</p>
+        </div>
+        <div class="work-top" style="margin-bottom:18px">
+          <div></div>
           <div class="filters" id="filters" role="group" aria-label="Filter projects" data-reveal>
             <span class="filter-pill" aria-hidden="true"></span>
             <button type="button" aria-pressed="true" data-filter="all">All<span class="n">7</span></button>
