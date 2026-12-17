@@ -4597,9 +4597,13 @@
   align-items: flex-end;
   justify-content: center;
   padding: 6px 14px 12px 0;
+  min-width: 0;
 }
 .dual-device .desk-shot {
   width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
@@ -4609,12 +4613,20 @@
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 24%;
-  max-width: 145px;
+  width: 22%;
+  max-width: 128px;
+  height: auto;
+  max-height: 92%;
+  object-fit: cover;
   border-radius: 14px;
   border: 2px solid rgba(255, 255, 255, 0.22);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
   display: block;
+}
+@media (max-width: 600px) {
+  .live-flagship { padding: 18px; gap: 18px; }
+  .dual-device { padding: 4px 8px 8px 0; }
+  .dual-device .mob-shot { width: 24%; max-width: 96px; border-radius: 10px; }
 }
 .live-grid {
   display: grid;
