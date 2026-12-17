@@ -4232,6 +4232,8 @@
 
       .hero-wrap {
         width: 100%;
+        padding-inline: clamp(20px, 4vw, 36px);
+        box-sizing: border-box;
         grid-template-columns: minmax(0, 1fr);
         text-align: left
       }
@@ -4415,7 +4417,8 @@
       }
 
       .mail-card a.mail {
-        font-size: .92rem
+        font-size: .82rem;
+        white-space: nowrap
       }
 
       .socials .social {
@@ -4673,6 +4676,7 @@
   position: absolute;
   top: 10px;
   left: 10px;
+  z-index: 2;
   padding: 3px 10px;
   border-radius: 999px;
   font-size: 11px;
