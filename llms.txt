@@ -1,0 +1,25 @@
+# Danu Septi Adi
+
+> Fullstack Developer, Rust & Automation Engineer based in Surabaya, Indonesia (B.S. in Informatics Engineering, ITATS — GPA 3.75/4.00, Sangat Memuaskan).
+
+## Identity & Verified Profiles
+- Website: https://danuseptiadi.my.id/
+- LinkedIn: https://www.linkedin.com/in/danu-septi-adi/
+- GitHub (Personal): https://github.com/danu-septi-adi
+- GitHub (Systems & Open Source): https://github.com/examinis-heaven
+- Email: danuseptiadi2291@gmail.com
+
+## Experience
+- **Fullstack Developer — PT Val The Consultan** (May 2026 – Sep 2026): Re-engineered legacy web stacks into Nuxt.js & Laravel (+40% render efficiency), built 8-brand webhook lead pipelines (`valivingbali.com`, `vtcgroup.id`), payment gateway APIs, and dynamic CMS/SEO workflows.
+- **Technical Support & Problem Solver — PT Vpoint Mediasolusindo** (Mar 2025 – Dec 2025): Achieved 98% technical SLA resolution across ASP.NET Core, T-SQL Server, IIS & Linux; onboarded 50+ enterprise users with 0 downtime and +25% system stability.
+- **Project Developer (Internship) — Institut Teknologi Adhi Tama Surabaya (ITATS)** (Sep 2023 – Dec 2023): Engineered *Aplikasi Surat-Menyurat Prodi Teknik Informatika ITATS* using Laravel, SDLC Waterfall, granular RBAC, and automated SMTP/API email microservices (0 critical bugs), published in Prosiding SEMTIK ITATS (2023).
+
+## Education & Publications
+- **B.S. in Informatics Engineering (S.Kom)** — Institut Teknologi Adhi Tama Surabaya (ITATS), 2020–2025, GPA 3.75/4.00.
+- [Rancang Bangun Aplikasi Surat-Menyurat Program Studi Teknik Informatika ITATS (SEMTIK 2023)](https://ejurnal.itats.ac.id/semtik/article/view/4705)
+- [Klasifikasi Cuaca Kota Bandung dengan Menggunakan Algoritma K-Nearest Neighbors (SNESTIK V 2025)](https://ejurnal.itats.ac.id/snestik/article/view/7622)
+- [Rancang Bangun Aplikasi Asessmen Online Pada Pembelajaran Pemrograman Menggunakan Model Prototype (ITATS Thesis 2025)](https://library.itats.ac.id/index.php?p=show_detail&id=32949)
+
+## Featured Open-Source Projects
+- [Rust cPanel](https://github.com/examinis-heaven/rust-cpanel): Lightweight Rust web hosting control panel with multi-runtime management, Cloudflare API DNS automation, and thin glassmorphism UI.
+- [Rust-SSH & PixPress](https://github.com/examinis-heaven): High-speed Rust CLI & systems utilities.
