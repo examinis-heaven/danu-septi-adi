@@ -5053,6 +5053,25 @@ body::after {
   font-variant-numeric: tabular-nums;
 }
 
+/* Hero typing animation text & caret (fixed visibility after removing --grad) */
+.rot {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  color: var(--accent) !important;
+}
+.caret {
+  background: var(--accent) !important;
+  box-shadow: none !important;
+}
+
+/* Process active step dot (keep visible without --grad) */
+.step.lit .step-dot {
+  background: var(--accent) !important;
+  color: #fff !important;
+  border-color: var(--accent) !important;
+}
+
 .stat-num,
 .mk-kpis b,
 .pm-num,
