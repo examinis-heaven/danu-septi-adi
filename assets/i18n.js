@@ -235,8 +235,6 @@
     '#marketing .mk-pillars .mk-card:nth-child(2) .link-go': 'Diskusi peran ',
     '#marketing .mk-pillars .mk-card:nth-child(3) .link-go': 'Baca Jurnal SEMTIK ',
     '#marketing .rv-head .link-go': 'Lihat Profil GitHub ',
-    '#marketing .mk-cta a[href*="EN.pdf"]': 'Unduh CV (EN)',
-    '#marketing .mk-cta a[href*="Fullstack_Automation.pdf"]': 'Unduh CV (ID)',
     '#compastian-ecosystem .eco-head .btn': 'Hub Orkestrasi ',
     '#f-submit .lbl': 'Kirim pesan',
     '#send-another': 'Kirim pesan lain',
@@ -354,7 +352,7 @@
       p.textContent = isId ? CARD_DESC_ID[key] : en;
     });
 
-    // Hero static aria/label refresh & mobile menu labels
+    // Mobile menu labels
     const mm = {
       '#mobile-menu a[href="#about"]': ['About', 'Tentang'],
       '#mobile-menu a[href="#services"]': ['Services', 'Layanan'],
@@ -367,6 +365,17 @@
       const el = document.querySelector(sel);
       if (el) setTextKeepIcons(el, isId ? pair[1] : pair[0]);
     }
+
+    // Single CV download button & modal labels
+    document.querySelectorAll('[data-cv-modal]').forEach(btn => {
+      setTextKeepIcons(btn, isId ? 'Unduh CV' : 'Download CV');
+    });
+    const cvTitle = document.getElementById('cv-modal-title');
+    const cvSub = document.getElementById('cv-modal-sub');
+    if (cvTitle) cvTitle.textContent = isId ? 'Pilih bahasa CV' : 'Choose CV language';
+    if (cvSub) cvSub.textContent = isId
+      ? 'Pilih versi PDF yang ingin dibuka atau diunduh.'
+      : 'Select the PDF version you want to view or download.';
 
     window.__pfLang = lang;
     if (save) {
@@ -394,6 +403,36 @@
       const next = opt ? opt.dataset.langOpt : (window.__pfLang === 'id' ? 'en' : 'id');
       applyLang(next, true);
     });
+
+    // CV language picker modal wiring
+    const cvModal = document.getElementById('cv-modal');
+    if (cvModal) {
+      const panel = cvModal.querySelector('.cv-modal-panel');
+      let lastTrigger = null;
+      const openCv = trigger => {
+        lastTrigger = trigger || document.activeElement;
+        cvModal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        if (panel) panel.focus({ preventScroll: true });
+      };
+      const closeCv = () => {
+        if (cvModal.hidden) return;
+        cvModal.hidden = true;
+        document.body.style.overflow = '';
+        if (lastTrigger && lastTrigger.focus) lastTrigger.focus({ preventScroll: true });
+      };
+      document.addEventListener('click', e => {
+        const trg = e.target.closest('[data-cv-modal]');
+        if (trg) { openCv(trg); return; }
+        if (e.target.closest('[data-cv-close]') || e.target.closest('.cv-opt')) {
+          if (e.target.closest('.cv-opt')) setTimeout(closeCv, 80);
+          else closeCv();
+        }
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && !cvModal.hidden) closeCv();
+      });
+    }
   }
 
   if (document.readyState === 'loading') {

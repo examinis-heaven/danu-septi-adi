@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=12">
+  <link rel="stylesheet" href="assets/style.css?v=13">
 </head>
 
 <body>
@@ -504,12 +504,9 @@
             <a href="#contact" class="btn btn-primary magnetic">Start a project <svg class="i go">
                 <use href="#i-arrow-right" />
               </svg></a>
-            <a href="/docs/biodata/CV_Danu_Septi_Adi_EN.pdf" target="_blank" rel="noopener" class="btn btn-ghost magnetic"><svg class="i">
+            <button type="button" class="btn btn-ghost magnetic" data-cv-modal><svg class="i">
                 <use href="#i-download" />
-              </svg>CV (EN)</a>
-            <a href="/docs/biodata/CV_Danu_Septi_Adi_Fullstack_Automation.pdf" target="_blank" rel="noopener" class="btn btn-ghost magnetic"><svg class="i">
-                <use href="#i-download" />
-              </svg>CV (ID)</a>
+              </svg>Download CV</button>
             <a href="https://www.linkedin.com/in/danu-septi-adi/" target="_blank" rel="me noopener" class="btn btn-ghost magnetic"><svg class="si" style="color:#0a66c2"><use href="#si-linkedin" /></svg>LinkedIn</a>
           </div>
           <ul class="hero-facts" data-in style="--o:7">
@@ -1240,14 +1237,9 @@
         </div>
 
         <div class="mk-cta" data-reveal>
-          <a class="btn btn-primary magnetic" href="/docs/biodata/CV_Danu_Septi_Adi_EN.pdf" target="_blank"
-            rel="noopener"><svg class="i">
+          <button type="button" class="btn btn-primary magnetic" data-cv-modal><svg class="i">
               <use href="#i-download" />
-            </svg>Download CV (EN)</a>
-          <a class="btn btn-ghost magnetic" href="/docs/biodata/CV_Danu_Septi_Adi_Fullstack_Automation.pdf" target="_blank"
-            rel="noopener"><svg class="i">
-              <use href="#i-download" />
-            </svg>Download CV (ID)</a>
+            </svg>Download CV</button>
           <a class="btn btn-ghost magnetic" href="https://github.com/danu-septi-adi" target="_blank"
             rel="noopener"><svg class="si">
               <use href="#si-github" />
@@ -3060,7 +3052,33 @@
       );
     }
   </style>
-  <script src="assets/i18n.js?v=3" defer></script>
+  <!-- ============ CV language modal ============ -->
+  <div class="cv-modal" id="cv-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="cv-modal-bg" data-cv-close></div>
+    <div class="cv-modal-panel" tabindex="-1">
+      <button class="cv-modal-x" type="button" data-cv-close aria-label="Close"><svg class="i"><use href="#i-x" /></svg></button>
+      <h3 id="cv-modal-title">Choose CV language</h3>
+      <p id="cv-modal-sub">Select the PDF version you want to view or download.</p>
+      <div class="cv-modal-opts">
+        <a class="cv-opt" href="/docs/biodata/CV_Danu_Septi_Adi_EN.pdf" target="_blank" rel="noopener">
+          <div>
+            <strong id="cv-opt-en-title">English</strong>
+            <span id="cv-opt-en-desc">B.Sc. in Informatics Engineering · PDF</span>
+          </div>
+          <svg class="i"><use href="#i-download" /></svg>
+        </a>
+        <a class="cv-opt" href="/docs/biodata/CV_Danu_Septi_Adi_Fullstack_Automation.pdf" target="_blank" rel="noopener">
+          <div>
+            <strong id="cv-opt-id-title">Bahasa Indonesia</strong>
+            <span id="cv-opt-id-desc">S.Kom Teknik Informatika · PDF</span>
+          </div>
+          <svg class="i"><use href="#i-download" /></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/i18n.js?v=4" defer></script>
 </body>
 
 </html>
