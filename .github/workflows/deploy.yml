@@ -1,0 +1,44 @@
+name: Deploy to Rust cPanel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger HMAC-signed panel deploy webhook
+        env:
+          DEPLOY_WEBHOOK_URL: ${{ secrets.DEPLOY_WEBHOOK_URL }}
+          DEPLOY_SECRET: ${{ secrets.DEPLOY_SECRET }}
+        run: |
+          set -euo pipefail
+          if [ -z "${DEPLOY_WEBHOOK_URL:-}" ] || [ -z "${DEPLOY_SECRET:-}" ]; then
+            echo "ERROR: Set DEPLOY_WEBHOOK_URL and DEPLOY_SECRET in GitHub Repository Secrets."
+            exit 1
+          fi
+
+          TS="$(date +%s)"
+          NONCE="$(cat /proc/sys/kernel/random/uuid)"
+          BODY="$(printf '{"ref":"refs/heads/%s","sha":"%s","repo":"%s"}' "${GITHUB_REF_NAME}" "${GITHUB_SHA}" "${GITHUB_REPOSITORY}")"
+          SIG="sha256=$(printf '%s.%s' "${TS}" "${BODY}" | openssl dgst -sha256 -hmac "${DEPLOY_SECRET}" -binary | xxd -p -c 256)"
+
+          HTTP_CODE="$(curl -sS -o /tmp/deploy_resp.json -w "%{http_code}" \
+            -X POST "${DEPLOY_WEBHOOK_URL}" \
+            -H "Content-Type: application/json" \
+            -H "X-GitHub-Event: push" \
+            -H "X-Deploy-Timestamp: ${TS}" \
+            -H "X-Deploy-Nonce: ${NONCE}" \
+            -H "X-Hub-Signature-256: ${SIG}" \
+            --data-binary "${BODY}")"
+
+          echo "HTTP ${HTTP_CODE}"
+          cat /tmp/deploy_resp.json
+          echo ""
+          test "${HTTP_CODE}" -ge 200 -a "${HTTP_CODE}" -lt 300
