@@ -4845,3 +4845,38 @@
 @media (min-width: 1100px) {
   .oss-strip { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* --- Bilingual EN / ID Toggle --- */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.lang-toggle:hover {
+  border-color: rgba(56, 189, 248, 0.5);
+  background: rgba(255, 255, 255, 0.09);
+}
+.lang-toggle [data-lang-opt] {
+  padding: 5px 8px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.lang-toggle [data-lang-opt].active {
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: #fff;
+}
+.mm-lang {
+  margin-top: 14px;
+  display: inline-flex;
+}

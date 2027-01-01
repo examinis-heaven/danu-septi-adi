@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 
 <body>
@@ -450,6 +450,10 @@
         </ul>
       </nav>
       <div class="nav-right">
+        <button class="lang-toggle" type="button" aria-label="Ganti bahasa ke Indonesia">
+          <span data-lang-opt="en" class="active">EN</span>
+          <span data-lang-opt="id">ID</span>
+        </button>
         <a href="#contact" class="btn btn-primary btn-sm magnetic">Hire me <svg class="i go">
             <use href="#i-arrow-right" />
           </svg></a>
@@ -465,6 +469,10 @@
     <a href="#work" style="--i:3"><small>04</small>Work</a>
     <a href="#process" style="--i:4"><small>05</small>Process</a>
     <a href="#contact" style="--i:5"><small>06</small>Contact</a>
+    <button class="lang-toggle mm-lang" type="button" aria-label="Ganti bahasa ke Indonesia">
+      <span data-lang-opt="en" class="active">EN</span>
+      <span data-lang-opt="id">ID</span>
+    </button>
     <p class="mm-foot">danuseptiadi2291@gmail.com · Surabaya, ID</p>
   </div>
 
@@ -3068,6 +3076,7 @@
       );
     }
   </style>
+  <script src="assets/i18n.js?v=1" defer></script>
 </body>
 
 </html>
