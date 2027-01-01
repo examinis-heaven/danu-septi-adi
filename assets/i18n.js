@@ -45,7 +45,7 @@
   const HTML_ID = {
     // Hero
     '#home .pill': '<span class="dot"></span>Terbuka untuk peluang baru',
-    '#home .hello': 'Halo, saya <strong>Danu Septi Adi, S.Kom</strong> <span class="wave" aria-hidden="true">👋</span>',
+    '#home .hello': '<strong>Danu Septi Adi, S.Kom</strong> · Surabaya, Indonesia',
     '#home .hero-sub': 'Full Stack Developer &amp; Automation Engineer di Surabaya (S1 Teknik Informatika ITATS, IPK 3.75). Saya membangun <b>aplikasi web, API, microservices</b>, dan <b>alat otomasi</b> dengan Laravel, Nuxt.js, Next.js, React, ASP.NET Core, serta Docker.',
 
     // About
@@ -154,7 +154,7 @@
     '#contact-form fieldset.chips legend': 'Kebutuhan Anda?',
     '#contact-form label[for="f-msg"]': 'Ceritakan kebutuhan proyek atau posisi',
     '#contact-form .form-note': 'Lebih suka email langsung? Tulis ke <a href="mailto:danuseptiadi2291@gmail.com">danuseptiadi2291@gmail.com</a>',
-    '#form-success h3': 'Pesan terkirim!',
+    '#form-success h3': 'Pesan terkirim',
     '#success-text': 'Terima kasih sudah menghubungi saya. Saya akan segera membalas.',
 
     // Footer
