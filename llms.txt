@@ -1,6 +1,6 @@
 # Danu Septi Adi
 
-> Fullstack Developer, Rust & Automation Engineer based in Surabaya, Indonesia (B.S. in Informatics Engineering, ITATS — GPA 3.75/4.00, Sangat Memuaskan).
+> Full Stack Developer & Automation Engineer based in Surabaya, Indonesia (B.Sc. in Informatics Engineering, ITATS, GPA 3.75/4.00).
 
 ## Identity & Verified Profiles
 - Website: https://danuseptiadi.my.id/
@@ -8,18 +8,43 @@
 - GitHub (Personal): https://github.com/danu-septi-adi
 - GitHub (Systems & Open Source): https://github.com/examinis-heaven
 - Email: danuseptiadi2291@gmail.com
+- CV (English PDF): https://danuseptiadi.my.id/docs/biodata/CV_Danu_Septi_Adi_EN.pdf
+- CV (Indonesian PDF): https://danuseptiadi.my.id/docs/biodata/CV_Danu_Septi_Adi_Fullstack_Automation.pdf
 
 ## Experience
-- **Fullstack Developer — PT Val The Consultan** (May 2026 – Sep 2026): Re-engineered legacy web stacks into Nuxt.js & Laravel (+40% render efficiency), built 8-brand webhook lead pipelines (`valivingbali.com`, `vtcgroup.id`), payment gateway APIs, and dynamic CMS/SEO workflows.
-- **Technical Support & Problem Solver — PT Vpoint Mediasolusindo** (Mar 2025 – Dec 2025): Achieved 98% technical SLA resolution across ASP.NET Core, T-SQL Server, IIS & Linux; onboarded 50+ enterprise users with 0 downtime and +25% system stability.
-- **Project Developer (Internship) — Institut Teknologi Adhi Tama Surabaya (ITATS)** (Sep 2023 – Dec 2023): Engineered *Aplikasi Surat-Menyurat Prodi Teknik Informatika ITATS* using Laravel, SDLC Waterfall, granular RBAC, and automated SMTP/API email microservices (0 critical bugs), published in Prosiding SEMTIK ITATS (2023).
+- **Full Stack Developer — PT Val The Consultan** (May 2026 – Sep 2026): Rebuilt legacy pages on Nuxt.js and Laravel, converted PNG/JPG images to AVIF, compressed videos with HandBrake, and trimmed API calls per section to raise render efficiency up to 40%. Connected 8 business lines (`valivingbali.com`, `vtcgroup.id`) via webhook pipelines, payment gateway APIs, and dynamic CMS/SEO workflows.
+- **IT Support & Web Developer — PT Vpoint Mediasolusindo** (Mar 2025 – Dec 2025): Built a client-facing web reporting app with ASP.NET Core (.NET Core) and Microsoft SQL Server so all clients could check financial, stock, and operational reports. Resolved 98% of support tickets within SLA, onboarded 50+ users with zero downtime, and wrote bug reports that raised stability up to 25%.
+- **Project Developer (Intern) — Institut Teknologi Adhi Tama Surabaya (ITATS)** (Sep 2023 – Dec 2023): Built the correspondence web app for Informatics Engineering using Laravel, Waterfall SDLC, and RBAC, plus a token-based SMTP/API email microservice and black-box/integration tests (zero critical bugs). Published in Prosiding SEMTIK ITATS 2023.
 
 ## Education & Publications
-- **B.S. in Informatics Engineering (S.Kom)** — Institut Teknologi Adhi Tama Surabaya (ITATS), 2020–2025, GPA 3.75/4.00.
+- **B.Sc. in Informatics Engineering (S.Kom)** — Institut Teknologi Adhi Tama Surabaya (ITATS), Jun 2020 – Aug 2025, GPA 3.75/4.00.
 - [Rancang Bangun Aplikasi Surat-Menyurat Program Studi Teknik Informatika ITATS (SEMTIK 2023)](https://ejurnal.itats.ac.id/semtik/article/view/4705)
 - [Klasifikasi Cuaca Kota Bandung dengan Menggunakan Algoritma K-Nearest Neighbors (SNESTIK V 2025)](https://ejurnal.itats.ac.id/snestik/article/view/7622)
 - [Rancang Bangun Aplikasi Asessmen Online Pada Pembelajaran Pemrograman Menggunakan Model Prototype (ITATS Thesis 2025)](https://library.itats.ac.id/index.php?p=show_detail&id=32949)
 
-## Featured Open-Source Projects
-- [Rust cPanel](https://github.com/examinis-heaven/rust-cpanel): Lightweight Rust web hosting control panel with multi-runtime management, Cloudflare API DNS automation, and thin glassmorphism UI.
-- [Rust-SSH & PixPress](https://github.com/examinis-heaven): High-speed Rust CLI & systems utilities.
+## Compastian Ecosystem (11 Public Polyglot Repos, 19 Microservices)
+- Orchestration Hub: [compastian-ecosystem](https://github.com/danu-septi-adi/compastian-ecosystem) (Python, Docker)
+- [erp-core-laravel-postgresql-mysql](https://github.com/danu-septi-adi/erp-core-laravel-postgresql-mysql) (Laravel, PostgreSQL, MySQL)
+- [customer-portal-nextjs-ts](https://github.com/danu-septi-adi/customer-portal-nextjs-ts) (Next.js, TypeScript, Docker)
+- [admin-dashboard-react-ts](https://github.com/danu-septi-adi/admin-dashboard-react-ts) (React, TypeScript, Vite, Docker)
+- [product-catalog-nestjs-mongodb](https://github.com/danu-septi-adi/product-catalog-nestjs-mongodb) (NestJS, MongoDB, Docker)
+- [reporting-api-aspnet-core-postgresql](https://github.com/danu-septi-adi/reporting-api-aspnet-core-postgresql) (ASP.NET Core, EF Core, PostgreSQL)
+- [commerce-engine-springboot-postgresql-mysql](https://github.com/danu-septi-adi/commerce-engine-springboot-postgresql-mysql) (Java, Spring Boot, Saga)
+- [ai-analytics-fastapi-clickhouse-redis](https://github.com/danu-septi-adi/ai-analytics-fastapi-clickhouse-redis) (FastAPI, ClickHouse, Redis)
+- [integration-search-go-gin-elasticsearch-redis](https://github.com/danu-septi-adi/integration-search-go-gin-elasticsearch-redis) (Go Gin, Elasticsearch, Redis)
+- [event-realtime-rust-tokio-redis-clickhouse](https://github.com/danu-septi-adi/event-realtime-rust-tokio-redis-clickhouse) (Rust, Tokio, Redis, ClickHouse)
+- [platform-infra-docker-kong-rabbitmq](https://github.com/danu-septi-adi/platform-infra-docker-kong-rabbitmq) (Docker, Kong, RabbitMQ, Keycloak)
+- [company-profile-wordpress-mysql](https://github.com/danu-septi-adi/company-profile-wordpress-mysql) (WordPress, PHP, MySQL, SEO)
+
+## Live Apps & Other Public Open-Source Projects
+- [Ketuk2x](https://ketuk2x.is-fast.my.id/): Lightweight double-tap screen Android app and landing page.
+- [TVKu](https://tvku.is-fast.my.id/): Lightweight Android TV Indonesian streaming app and landing page.
+- [D-Slim](https://d-slim.is-fast.my.id/): Offline Kotlin Android storage and media compressor ([GitHub](https://github.com/danu-septi-adi/D-Slim)).
+- [rust-cpanel](https://github.com/examinis-heaven/rust-cpanel): Lightweight Rust web hosting control panel with multi-runtime management and Cloudflare API DNS automation.
+- [rust-ssh](https://github.com/examinis-heaven/rust-ssh): Portable OpenSSH-compatible SSH-2 & SFTP server in Rust.
+- [glints-job-cli](https://github.com/examinis-heaven/glints-job-cli): Generic CLI across public job APIs with CV scoring and local interview dashboard.
+- [browser-agent-bridge](https://github.com/examinis-heaven/browser-agent-bridge): Persistent Chrome profile manager and Puppeteer/CDP bridge.
+- [mynotes](https://github.com/danu-septi-adi/mynotes): Offline-first personal finance and multi-currency tracker web app.
+- [wa-cs-ai](https://github.com/examinis-heaven/wa-cs-ai): WhatsApp customer service automation bot with modular skills and web dashboard.
+- [2fa-live-code](https://github.com/examinis-heaven/2fa-live-code): Client-side zero-tracking browser 2FA TOTP authenticator.
+- [cpns-vacancy-scraper](https://github.com/examinis-heaven/cpns-vacancy-scraper): Scraper and HTML report generator for Indonesian CPNS job openings.
