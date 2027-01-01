@@ -42,9 +42,6 @@
 - [D-Slim](https://d-slim.is-fast.my.id/): Offline Kotlin Android storage and media compressor ([GitHub](https://github.com/danu-septi-adi/D-Slim)).
 - [rust-cpanel](https://github.com/examinis-heaven/rust-cpanel): Lightweight Rust web hosting control panel with multi-runtime management and Cloudflare API DNS automation.
 - [rust-ssh](https://github.com/examinis-heaven/rust-ssh): Portable OpenSSH-compatible SSH-2 & SFTP server in Rust.
-- [glints-job-cli](https://github.com/examinis-heaven/glints-job-cli): Generic CLI across public job APIs with CV scoring and local interview dashboard.
-- [browser-agent-bridge](https://github.com/examinis-heaven/browser-agent-bridge): Persistent Chrome profile manager and Puppeteer/CDP bridge.
 - [mynotes](https://github.com/danu-septi-adi/mynotes): Offline-first personal finance and multi-currency tracker web app.
 - [wa-cs-ai](https://github.com/examinis-heaven/wa-cs-ai): WhatsApp customer service automation bot with modular skills and web dashboard.
 - [2fa-live-code](https://github.com/examinis-heaven/2fa-live-code): Client-side zero-tracking browser 2FA TOTP authenticator.
-- [cpns-vacancy-scraper](https://github.com/examinis-heaven/cpns-vacancy-scraper): Scraper and HTML report generator for Indonesian CPNS job openings.

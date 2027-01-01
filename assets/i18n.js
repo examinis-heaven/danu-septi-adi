@@ -270,11 +270,8 @@
     'event-realtime-rust-tokio-redis-clickhouse': 'Pemroses event real-time dengan mode standalone maupun terintegrasi.',
     'platform-infra-docker-kong-rabbitmq': 'API gateway, message broker, SSO Keycloak, dan observabilitas bersama.',
     'company-profile-wordpress-mysql': 'Website company profile resmi dengan SEO Rank Math dan optimasi media.',
-    'glints-job-cli': 'CLI generik lintas API lowongan publik dengan skor CV dan dashboard interview lokal.',
-    'browser-agent-bridge': 'Manajer profil Chrome persisten dan bridge CDP untuk otomasi browser berulang.',
     '/mynotes': 'Aplikasi web pencatatan keuangan pribadi dan konversi mata uang offline-first.',
-    'wa-cs-ai': 'Bot otomasi layanan pelanggan WhatsApp dengan modul skill dan dashboard web.',
-    'cpns-vacancy-scraper': 'Scraper dan generator laporan HTML untuk informasi lowongan CPNS.'
+    'wa-cs-ai': 'Bot otomasi layanan pelanggan WhatsApp dengan modul skill dan dashboard web.'
   };
 
   // Capture original EN snapshots once before any mutation
